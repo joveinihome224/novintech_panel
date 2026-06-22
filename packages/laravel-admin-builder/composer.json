@@ -1,0 +1,27 @@
+{
+  "name": "novintech/laravel-admin-builder",
+  "description": "Modular admin panel builder for Laravel-NovinTech Production",
+  "type": "library",
+  "version": "1.8.0",
+  "autoload": {
+    "psr-4": {
+      "NovinTech\\AdminBuilder\\": "src/"
+    },
+    "files": [
+        "src/Helpers/helpers.php"
+    ]
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "NovinTech\\AdminBuilder\\AdminBuilderServiceProvider"
+      ]
+    }
+  },
+  "require": {
+    "php": "^8.2",
+    "illuminate/support": "^12.0|^13.0",
+    "spatie/laravel-permission": "^6.0|^7.0",
+    "reliese/laravel": "^1.4"
+  }
+}

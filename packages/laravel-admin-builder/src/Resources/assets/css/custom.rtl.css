@@ -1,0 +1,24 @@
+@font-face {
+    font-family: IRANSans;
+    src: url("../fonts/iransans/eot/IRANSansWeb.eot");
+    src: url("../fonts/iransans/eot/IRANSansWeb.eot?#iefix")
+            format("embedded-opentype"),
+        url("../fonts/iransans/woff2/IRANSansWeb.woff2")
+            format("woff2"),
+        url("../fonts/iransans/woff/IRANSansWeb.woff") format("woff"),
+        url("../fonts/iransans/ttf/IRANSansWeb.ttf") format("truetype");
+    font-style: normal;
+}
+@font-face {
+    font-family: IRANYekan;
+    src: url("../fonts/iranyekan/BYekan_bold.ttf");
+
+    font-style: normal;
+}
+*:not(i):not(i *) {
+    font-family: IRANSans !important;
+}
+
+.menu-sub-indention .menu-item .menu-item .menu-link.active{margin-left:0!important}
+
+

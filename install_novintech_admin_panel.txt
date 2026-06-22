@@ -1,0 +1,3 @@
+install_novintech_admin_panel
+---------------
+- add follow code into laravel composer.json
